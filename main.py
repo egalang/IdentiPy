@@ -6,8 +6,8 @@ BASE_URL = "https://sis.obbserver.com"
 LOGIN_URL = f"{BASE_URL}/api/auth/login"
 LOG_URL = f"{BASE_URL}/api/attendance/log"
 
-USERNAME = "erwin.galang@obbsco.com"
-PASSWORD = "B4L40F!renz@130"
+USERNAME = "" #username
+PASSWORD = "" #password
 
 # ----------------------------
 # Utilities
